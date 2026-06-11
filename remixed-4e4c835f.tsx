@@ -315,6 +315,17 @@ export default function App() {
     setScreen("lobby");
   };
 
+  const logout = () => {
+    setPlayer("");
+    setGender("male");
+    setNameInput("");
+    setGenderInput("male");
+    setSelGame(null);
+    setLastResult(null);
+    setShowCsv(false);
+    setScreen("login");
+  };
+
   const finish = async ({ score, meta }) => {
     const did = deviceId || getDeviceId();
     const s = { id: uid(), device_id: did, player, gender, game: selGame.id, score, timestamp: nowISO(), ...meta };
@@ -402,6 +413,7 @@ export default function App() {
           <div style={{ display: "flex", gap: 6 }}>
             <button onClick={() => setScreen("leaderboard")} style={S.smallBtn}>🏆</button>
             <button onClick={() => setScreen("data")} style={S.smallBtn}>📊</button>
+            <button onClick={logout} style={{ ...S.smallBtn, color: "#fc8181" }}>Logout</button>
           </div>
         </div>
 
