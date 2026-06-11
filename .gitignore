@@ -1,0 +1,38 @@
+# Python / Streamlit cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/cache/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit local secrets and runtime files
+.streamlit/secrets.toml
+.streamlit/config.toml
+streamlit.*.log
+*.log
+
+# Local exports from the game UI
+game_sessions.csv
+*.csv
+
+# Optional frontend artifacts if the TSX app is later built with Node/Vite
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
